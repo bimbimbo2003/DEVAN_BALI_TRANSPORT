@@ -1,0 +1,100 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#080a08;color:#eeeae0;font-family:Inter,sans-serif;font-weight:300}.grain{position:fixed;inset:0;z-index:60;pointer-events:none;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}#loader{position:fixed;inset:0;background:#050405;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:out 1s 3.6s forwards;pointer-events:none;overflow:hidden}
+#loader:before{content:"";position:absolute;width:65vw;height:65vw;max-width:760px;max-height:760px;border-radius:50%;border:1px solid rgba(145,82,205,.2);box-shadow:0 0 100px rgba(112,43,178,.18),inset 0 0 100px rgba(112,43,178,.08);animation:loaderPulse 3s ease-in-out infinite}
+.loader-logo-wrap{position:relative;z-index:2;width:min(330px,58vw);height:min(330px,58vw);border-radius:50%;overflow:hidden;opacity:0;transform:scale(.76);animation:logoReveal 1.25s .35s cubic-bezier(.16,1,.3,1) forwards;box-shadow:0 0 80px rgba(128,54,190,.35)}
+.loader-logo-wrap img{width:100%;height:100%;object-fit:cover}
+.loader-line{position:relative;z-index:2;width:0;height:1px;background:#9c69c7;margin:30px 0 17px;animation:lineReveal .9s 1.35s ease forwards}
+#loader p,#loader small{position:relative;z-index:2;font-size:8px;letter-spacing:.3em;color:#aaa;text-transform:uppercase;opacity:0;animation:textReveal .8s 1.55s ease forwards}
+#loader h1{position:relative;z-index:2;text-align:center;font:500 clamp(38px,6vw,76px)/.82 "Cormorant Garamond",serif;letter-spacing:-.04em;margin:7px 0 18px;opacity:0;animation:textReveal 1s 1.7s ease forwards}
+#loader h1 em{font-style:italic;color:#c8b68d}
+@keyframes logoReveal{to{opacity:1;transform:scale(1)}}@keyframes lineReveal{to{width:150px}}@keyframes textReveal{to{opacity:1;transform:translateY(0)}}@keyframes loaderPulse{50%{transform:scale(1.04);opacity:.7}}@keyframes out{to{opacity:0;visibility:hidden}}.nav{position:fixed;z-index:50;top:0;left:0;right:0;padding:27px 5vw;display:flex;justify-content:space-between;align-items:center;mix-blend-mode:difference}.logo{color:#fff;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:.14em}.logo span{font-weight:300;margin-left:5px}.nav nav{display:flex;gap:32px}.nav nav a{color:#fff;text-decoration:none;font-size:9px;letter-spacing:.17em;text-transform:uppercase}.menu{display:none}.hero{height:100svh;min-height:680px;position:relative;overflow:hidden;display:flex;align-items:center;padding:0 9vw}.hero-img{position:absolute;inset:-3%;width:106%;height:106%;object-fit:cover;animation:zoom 13s forwards}.hero-img.broken{opacity:0}.hero-shade,.experience-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,5,2,.87),rgba(2,5,2,.25) 70%),linear-gradient(0deg,#080a08,transparent 25%,transparent 72%,#080a08)}@keyframes zoom{from{transform:scale(1.1)}to{transform:scale(1)}}.hero-copy{position:relative;z-index:2;max-width:780px;animation:rise 1.1s 2.7s both}.eyebrow{font-size:9px;letter-spacing:.3em;color:#aaa799;text-transform:uppercase;margin:0 0 22px}.hero h2,h2{font:500 clamp(72px,10vw,145px)/.83 "Cormorant Garamond",serif;letter-spacing:-.055em;margin:0}.hero h2 em,h2 em{font-style:italic;color:#c8b68d}.hero-copy>p:not(.eyebrow){max-width:460px;font-size:12px;line-height:1.85;color:#c8c8c0;margin:34px 0}.line-btn{display:inline-flex;gap:25px;color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.18em;font-size:8px;border-bottom:1px solid #777;padding-bottom:12px}.line-btn b{font-size:17px;font-weight:300}.hero-coord,.hero-num,.scroll{position:absolute;z-index:2;bottom:40px;font-size:8px;letter-spacing:.2em;color:#999}.hero-coord{right:5vw}.hero-num{right:5vw;bottom:62px}.scroll{left:5vw;display:flex;gap:12px;align-items:center}.scroll i{width:48px;height:1px;background:#777}@keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}.journal,.route,.places,.gems{padding:160px 7vw}.journal h2,.route h2,.places h2,.gems h2,.experience h2{font-size:clamp(60px,8vw,115px)}.journal-row{display:flex;justify-content:space-between;align-items:end;margin-top:65px}.journal-row p{max-width:620px;color:#96968e;font-size:12px;line-height:1.9}.journal-row b{color:#d6d0be}.journal-row span{font-size:8px;letter-spacing:.2em;color:#666}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:65px}.section-head>p{max-width:290px;color:#888;font-size:11px;line-height:1.85}.route-visual{height:260px;position:relative;margin:20px 0 55px;background:radial-gradient(circle at 50% 50%,#171d16,#0a0d09 65%);border:1px solid #20251f;overflow:hidden}.route-line{position:absolute;left:14%;right:14%;top:51%;height:1px;background:linear-gradient(90deg,#777,#b7ae8d,#777);box-shadow:0 0 25px #777;transform:rotate(-8deg)}.route-stop{position:absolute;top:39%;display:flex;flex-direction:column;align-items:center;gap:5px}.route-stop span{width:34px;height:34px;border:1px solid #aaa;border-radius:50%;display:grid;place-items:center;background:#0d100c;font-size:8px}.route-stop b{font:500 22px "Cormorant Garamond",serif}.route-stop small{font-size:7px;letter-spacing:.2em;color:#777}.first{left:12%}.second{left:46%}.third{right:10%}.route-direction{position:absolute;right:20px;top:18px;font-size:7px;letter-spacing:.2em;color:#777}.route-note{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #282b27;border-bottom:1px solid #282b27}.route-note div{padding:24px;border-right:1px solid #282b27;display:grid;grid-template-columns:35px 1fr;gap:4px}.route-note div:last-child{border:0}.route-note strong{grid-row:span 3;font:22px "Cormorant Garamond",serif;color:#777}.route-note span,.route-note small{font-size:7px;letter-spacing:.16em;color:#777;text-transform:uppercase}.route-note b{font:500 25px "Cormorant Garamond",serif}.route-disclaimer{font-size:8px;color:#666;line-height:1.7;margin-top:20px}.place-card{display:grid;grid-template-columns:1.2fr .8fr;min-height:600px;margin-bottom:24px;background:#10130f;border:1px solid #20251f;overflow:hidden}.place-card.reverse{grid-template-columns:.8fr 1.2fr}.place-card.reverse .photo-frame{order:2}.place-card.reverse .place-copy{order:1}.photo-frame{position:relative;min-height:600px;overflow:hidden;background:linear-gradient(135deg,#263026,#0b0e0b)}.photo-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s}.place-card:hover img{transform:scale(1.045)}.photo-frame img.broken{display:none}.photo-fallback{position:absolute;inset:0;display:grid;place-content:center;text-align:center;font:500 70px "Cormorant Garamond",serif;color:#8c927f;opacity:.7}.photo-fallback small{font:8px Inter,sans-serif;letter-spacing:.25em}.photo-count{position:absolute;right:25px;top:22px;font-size:8px;letter-spacing:.18em;color:#ddd}.place-copy{padding:70px 55px;align-self:center}.place-copy small,.gem small{font-size:8px;letter-spacing:.23em;color:#777}.place-copy h3{font:500 clamp(65px,8vw,110px)/.8 "Cormorant Garamond",serif;margin:15px 0}.place-copy p{color:#999;font-size:11px;line-height:1.8;max-width:320px}.place-copy a{display:inline-block;color:#fff;text-decoration:none;text-transform:uppercase;font-size:8px;letter-spacing:.17em;border-bottom:1px solid #666;padding-bottom:9px;margin-top:18px}.gem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.gem-img{height:360px;background-size:cover;background-position:center;filter:saturate(.72);transition:1s}.gem-img:hover{filter:saturate(1);transform:scale(1.015)}.gem-ubud{background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Rice_terraced_fields_in_Ubud.JPG")}.gem-kintamani{background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Kintamani_-_Danau_Batur_-_49818147221.jpg")}.gem-bedugul{background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Danau_Beratan_Bedugul.jpg")}.gem h3{font:500 42px "Cormorant Garamond",serif;margin:10px 0}.gem p{font-size:10px;color:#888;line-height:1.8;max-width:330px}.experience{height:85vh;min-height:600px;position:relative;display:flex;align-items:center;padding:0 10vw;overflow:hidden}.experience-bg{position:absolute;inset:-3%;background:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Pura_Ulun_Danu_Beratan_Bedugul_Bali.jpg") center/cover;filter:saturate(.72);transform:scale(1.03)}.experience-copy{position:relative;z-index:2}.experience-copy>p:not(.eyebrow){max-width:430px;color:#bbb;font-size:12px;line-height:1.8;margin:30px 0}footer{border-top:1px solid #222;padding:45px 5vw 30px;display:flex;justify-content:space-between;color:#666;font-size:10px}@media(max-width:800px){.nav{padding:22px 6vw}.nav nav{display:none}.menu{display:block;background:none;border:0}.menu i{display:block;width:24px;height:1px;background:#fff;margin:6px}.hero{padding:0 7vw}.hero h2{font-size:22vw}.hero-coord,.hero-num{display:none}.journal,.route,.places,.gems{padding:110px 7vw}.journal-row,.section-head{display:block}.journal-row span{display:block;margin-top:25px}.route-visual{height:360px}.route-line{left:18%;right:18%;transform:rotate(-20deg)}.first{left:9%;top:62%}.second{left:43%;top:42%}.third{right:7%;top:21%}.route-note{grid-template-columns:1fr}.route-note div{border-right:0;border-bottom:1px solid #282b27}.place-card,.place-card.reverse{display:flex;flex-direction:column;min-height:0}.place-card.reverse .photo-frame,.place-card.reverse .place-copy{order:initial}.photo-frame{min-height:420px}.place-copy{padding:45px 28px}.place-copy h3{font-size:75px}.gem-grid{grid-template-columns:1fr}.gem-img{height:330px}.experience{height:75vh;padding:0 8vw}.experience h2{font-size:19vw}footer{display:grid;gap:15px}}
+/* Local Ubud gallery */
+.ubud-gallery{background:#111;position:relative}
+.ubud-gallery .ubud-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .65s ease,transform 1.1s ease;z-index:1}
+.ubud-gallery .ubud-slide.active{opacity:1;transform:scale(1);z-index:2}
+.ubud-gallery .photo-fallback{z-index:0}
+.ubud-prev,.ubud-next{position:absolute;z-index:5;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(0,0,0,.22);color:#fff;font-size:17px;backdrop-filter:blur(8px);cursor:pointer}
+.ubud-prev{left:20px}.ubud-next{right:20px}
+.ubud-dots{position:absolute;z-index:5;left:50%;bottom:24px;transform:translateX(-50%);display:flex;gap:7px}
+.ubud-dots i{display:block;width:6px;height:6px;border:1px solid #fff;border-radius:50%}
+.ubud-dots i.active{background:#fff}
+.photo-credit{font-size:8px;color:#777;letter-spacing:.05em;margin-top:18px}
+
+/* Local Kintamani gallery */
+.kintamani-gallery{background:#111;position:relative}
+.kintamani-gallery .kintamani-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .65s ease,transform 1.1s ease;z-index:1}
+.kintamani-gallery .kintamani-slide.active{opacity:1;transform:scale(1);z-index:2}
+.kintamani-prev,.kintamani-next{position:absolute;z-index:5;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(0,0,0,.22);color:#fff;font-size:17px;backdrop-filter:blur(8px);cursor:pointer}
+.kintamani-prev{left:20px}.kintamani-next{right:20px}
+.kintamani-dots{position:absolute;z-index:5;left:50%;bottom:24px;transform:translateX(-50%);display:flex;gap:7px}
+.kintamani-dots i{display:block;width:6px;height:6px;border:1px solid #fff;border-radius:50%}
+.kintamani-dots i.active{background:#fff}
+
+/* Local Bedugul gallery */
+.bedugul-gallery{background:#111;position:relative}
+.bedugul-gallery .bedugul-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .65s ease,transform 1.1s ease;z-index:1}
+.bedugul-gallery .bedugul-slide.active{opacity:1;transform:scale(1);z-index:2}
+.bedugul-prev,.bedugul-next{position:absolute;z-index:5;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(0,0,0,.22);color:#fff;font-size:17px;backdrop-filter:blur(8px);cursor:pointer}
+.bedugul-prev{left:20px}.bedugul-next{right:20px}
+.bedugul-dots{position:absolute;z-index:5;left:50%;bottom:24px;transform:translateX(-50%);display:flex;gap:7px}
+.bedugul-dots i{display:block;width:6px;height:6px;border:1px solid #fff;border-radius:50%}
+.bedugul-dots i.active{background:#fff}
+
+.gem-grid{grid-template-columns:repeat(4,1fr)}
+.geger-cover{background-image:url("../assets/images/geger-beach-01.jpeg")}
+.open-geger{margin-top:8px;border:0;border-bottom:1px solid #666;padding:0 0 9px;background:none;color:#fff;text-transform:uppercase;font:8px Inter,sans-serif;letter-spacing:.17em;cursor:pointer}
+.geger-section{padding:150px 7vw;background:#0a0b09}
+.geger-gallery{height:min(78vh,760px);min-height:480px;position:relative;overflow:hidden;background:#111;border:1px solid #222}
+.geger-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity .7s ease,transform 1.2s ease}
+.geger-slide.active{opacity:1;transform:scale(1)}
+.geger-prev,.geger-next{position:absolute;z-index:5;top:50%;transform:translateY(-50%);width:48px;height:48px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(0,0,0,.25);color:#fff;font-size:18px;backdrop-filter:blur(8px);cursor:pointer}
+.geger-prev{left:24px}.geger-next{right:24px}
+.geger-dots{position:absolute;z-index:5;bottom:25px;left:50%;transform:translateX(-50%);display:flex;gap:8px}
+.geger-dots i{width:7px;height:7px;border:1px solid #fff;border-radius:50%;display:block}.geger-dots i.active{background:#fff}
+.geger-label{position:absolute;z-index:5;left:25px;top:25px;font-size:8px;letter-spacing:.2em;color:#fff;background:rgba(0,0,0,.25);padding:10px 12px;backdrop-filter:blur(8px)}
+.geger-meta{display:flex;justify-content:space-between;padding:18px 0;color:#666;font-size:8px;letter-spacing:.2em}
+@media(max-width:800px){.gem-grid{grid-template-columns:1fr}.geger-section{padding:110px 7vw}.geger-gallery{min-height:430px;height:65vh}.geger-meta{gap:15px;flex-wrap:wrap}}
+
+/* Uluwatu South Bali section */
+.uluwatu-section{padding:160px 7vw;background:#0a0b0a}
+.uluwatu-card{display:grid;grid-template-columns:1.35fr .65fr;min-height:650px;background:#11130f;border:1px solid #252822;overflow:hidden}
+.uluwatu-gallery{min-height:650px}
+.uluwatu-gallery .uluwatu-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .65s ease,transform 1.1s ease;z-index:1}
+.uluwatu-gallery .uluwatu-slide.active{opacity:1;transform:scale(1);z-index:2}
+.uluwatu-prev,.uluwatu-next{position:absolute;z-index:5;top:50%;transform:translateY(-50%);width:46px;height:46px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(0,0,0,.25);color:#fff;font-size:17px;backdrop-filter:blur(8px);cursor:pointer}
+.uluwatu-prev{left:20px}.uluwatu-next{right:20px}
+.uluwatu-dots{position:absolute;z-index:5;left:50%;bottom:24px;transform:translateX(-50%);display:flex;gap:7px}
+.uluwatu-dots i{display:block;width:6px;height:6px;border:1px solid #fff;border-radius:50%}
+.uluwatu-dots i.active{background:#fff}
+.uluwatu-copy{align-self:center;padding:65px 45px}
+.uluwatu-copy small,.uluwatu-meta span{font-size:8px;letter-spacing:.2em;color:#777}
+.uluwatu-copy h3{font:500 clamp(62px,7vw,105px)/.78 "Cormorant Garamond",serif;margin:20px 0}
+.uluwatu-copy h3 em{font-style:italic;color:#c8b68d}
+.uluwatu-copy>p{font-size:11px;line-height:1.9;color:#999;max-width:330px}
+.uluwatu-meta{border-top:1px solid #292d27;padding:18px 0;display:flex;flex-direction:column;gap:7px;margin-top:30px}
+.uluwatu-meta b{font:500 22px "Cormorant Garamond",serif;color:#d7d1c2}
+@media(max-width:800px){.uluwatu-section{padding:110px 7vw}.uluwatu-card{display:flex;flex-direction:column}.uluwatu-gallery{min-height:430px}.uluwatu-copy{padding:45px 28px}.uluwatu-copy h3{font-size:75px}}
+
+/* Devan Bali Transport branding + direct WhatsApp */
+.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-size:10px;font-weight:600;letter-spacing:.14em}
+.brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid rgba(255,255,255,.35)}
+.wa-nav{border-bottom:1px solid rgba(255,255,255,.7)!important;padding-bottom:5px}
+.wa-btn{display:inline-flex;margin-left:18px;gap:12px;align-items:center;color:#fff;text-decoration:none;text-transform:uppercase;letter-spacing:.14em;font-size:8px;border:1px solid rgba(255,255,255,.35);padding:14px 18px;background:rgba(20,10,30,.45);backdrop-filter:blur(8px);transition:.3s}
+.wa-btn:hover,.wa-big:hover{background:#6d35a8;transform:translateY(-2px)}
+.booking{padding:145px 8vw;display:grid;grid-template-columns:220px 1fr;gap:70px;align-items:center;background:radial-gradient(circle at 75% 50%,#22122e,#090a08 55%);border-top:1px solid #28212d}
+.booking-logo img{width:190px;height:190px;object-fit:cover;border-radius:50%;border:1px solid #6f4a85;box-shadow:0 0 60px rgba(111,55,160,.22)}
+.booking h2{font-size:clamp(62px,8vw,110px)}
+.booking-copy{max-width:480px;color:#999;font-size:11px;line-height:1.9;margin:28px 0}
+.wa-big{display:inline-flex;color:#fff;text-decoration:none;font-size:9px;letter-spacing:.18em;border:1px solid #6f4a85;padding:17px 22px;transition:.3s}
+.phone{display:block;margin-top:14px;color:#777;font-size:9px;letter-spacing:.16em}
+.footer-brand{display:flex;align-items:center;gap:10px;color:#777;font-size:10px;letter-spacing:.13em}
+.footer-brand img{width:35px;height:35px;border-radius:50%;object-fit:cover}
+@media(max-width:800px){
+  .brand span{display:none}.brand img{width:35px;height:35px}.wa-nav{display:none}
+  .wa-btn{margin:18px 0 0}.booking{grid-template-columns:1fr;padding:100px 7vw;gap:35px}.booking-logo img{width:130px;height:130px}
+}
+
+.route-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 20%,rgba(139,91,177,.08),transparent 70%);pointer-events:none}
+.route-stop{transition:transform .35s ease}
+.route-stop:hover{transform:translateY(-7px)}
+.route-stop span{box-shadow:0 0 0 6px rgba(160,111,190,.04),0 0 25px rgba(160,111,190,.18)}
+.route-direction{background:rgba(5,7,5,.45);padding:8px 10px}

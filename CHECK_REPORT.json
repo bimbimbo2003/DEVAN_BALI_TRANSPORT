@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "logo exists": true,
+    "opening uses supplied logo": true,
+    "WhatsApp direct": true,
+    "English route": true,
+    "English UI": true,
+    "no missing local assets": true,
+    "Uluwatu preserved": true,
+    "Geger preserved": true,
+    "CSS exists": true,
+    "JS exists": true
+  },
+  "missing_local_assets": [],
+  "remaining_possible_indonesian_ui_words": [],
+  "status": "PASS"
+}
